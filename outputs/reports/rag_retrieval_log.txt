@@ -1,0 +1,120 @@
+Question 1: What are the common safety considerations for mRNA vaccines?
+Retrieval latency: 0.0209 seconds
+
+Retrieved chunk 1:
+Dose selection for mRNA therapeutic products is generally determined by age, body weight where applicable, and the specific clinical indication. As a general reference range across mRNA vaccine platforms, primary-series doses commonly fall between 25 and 100 micrograms, while booster or lower-reactogenicity formulations are frequently dosed between 25 and 50 micrograms
+
+Retrieved chunk 2:
+Dose selection for mRNA therapeutic products is generally determined by age, body weight where applicable, and the specific clinical indication. As a general reference range across mRNA vaccine platforms, primary-series doses commonly fall between 25 and 100 micrograms, while booster or lower-reactogenicity formulations are frequently dosed between 25 and 50 micrograms
+
+Retrieved chunk 3:
+Prior history of a moderate reaction to an mRNA-based product, even if the reaction has since resolved.
+
+Candidate dose exceeding 100 micrograms combined with an elevated biomarker level.
+
+Age under 5 years combined with any pre-existing condition.
+
+3.3 Standard Warnings
+
+============================================================
+
+Question 2: What factors should be considered when evaluating patient reactions?
+Retrieval latency: 0.0107 seconds
+
+Retrieved chunk 1:
+4.1 Reporting Thresholds
+
+Any adverse event classified as moderate or severe must be documented within 24 hours of occurrence, including onset time, duration, severity, and any treatment administered. Mild, self-limiting reactions consistent with expected reactogenicity do not require individual reporting but should be captured in aggregate monitoring where available.
+
+4.2 Escalation Criteria
+
+Retrieved chunk 2:
+4.1 Reporting Thresholds
+
+Any adverse event classified as moderate or severe must be documented within 24 hours of occurrence, including onset time, duration, severity, and any treatment administered. Mild, self-limiting reactions consistent with expected reactogenicity do not require individual reporting but should be captured in aggregate monitoring where available.
+
+4.2 Escalation Criteria
+
+Retrieved chunk 3:
+4.2 Escalation Criteria
+
+An adverse event should be escalated to clinical safety review if it involves hospitalization, is life-threatening, results in persistent disability, or is otherwise considered medically significant by the administering clinician.
+
+End of Document.
+
+============================================================
+
+Question 3: What are the recommended vaccine storage conditions?
+Retrieval latency: 0.0119 seconds
+
+Retrieved chunk 1:
+1.2 Refrigerated Storage
+
+Refrigerated storage (2C to 8C) is acceptable for short-term use immediately prior to administration. Product must never be refrozen once thawed. Vials should be kept upright and protected from light at all times, as mRNA formulations are photosensitive and repeated freeze-thaw cycles degrade the lipid nanoparticle structure.
+
+1.3 Transport Conditions
+
+Retrieved chunk 2:
+1.2 Refrigerated Storage
+
+Refrigerated storage (2C to 8C) is acceptable for short-term use immediately prior to administration. Product must never be refrozen once thawed. Vials should be kept upright and protected from light at all times, as mRNA formulations are photosensitive and repeated freeze-thaw cycles degrade the lipid nanoparticle structure.
+
+1.3 Transport Conditions
+
+Retrieved chunk 3:
+1.3 Transport Conditions
+
+During transport, validated cold-chain shipping containers with continuous temperature logging are required. Any excursion above -15C for formulations requiring ultra-low storage must be documented and reviewed before the affected batch is approved for patient use. Deviations lasting longer than 1 hour require the batch to be quarantined pending quality review.
+
+1.4 Visual Inspection Prior to Use
+
+============================================================
+
+Question 4: What information is important for vaccine dosage assessment?
+Retrieval latency: 0.0155 seconds
+
+Retrieved chunk 1:
+Dose selection for mRNA therapeutic products is generally determined by age, body weight where applicable, and the specific clinical indication. As a general reference range across mRNA vaccine platforms, primary-series doses commonly fall between 25 and 100 micrograms, while booster or lower-reactogenicity formulations are frequently dosed between 25 and 50 micrograms
+
+Retrieved chunk 2:
+Dose selection for mRNA therapeutic products is generally determined by age, body weight where applicable, and the specific clinical indication. As a general reference range across mRNA vaccine platforms, primary-series doses commonly fall between 25 and 100 micrograms, while booster or lower-reactogenicity formulations are frequently dosed between 25 and 50 micrograms
+
+Retrieved chunk 3:
+Patients presenting with an inflammatory biomarker level meaningfully above the normal reference range at the time of screening should have dosing deferred until the biomarker returns to a normal range, or should receive the lowest clinically appropriate dose tier with enhanced post-administration monitoring, at the administering clinician's discretion.
+
+Section 3: Contraindications and Warnings
+
+3.1 Absolute Contraindications
+
+============================================================
+
+Question 5: What precautions should be considered for patients with prior reactions?
+Retrieval latency: 0.0128 seconds
+
+Retrieved chunk 1:
+3.3 Standard Warnings
+
+Patients should be monitored for at least 15 minutes following administration, or 30 minutes for patients with a documented history of any allergic reaction. Localized injection-site reactions (soreness, redness, mild swelling) are common and do not by themselves require secondary review. Systemic reactions such as fever, chills, or fatigue lasting more than 48 hours should be documented and reported.
+
+Section 4: Adverse Event Documentation
+
+4.1 Reporting Thresholds
+
+Retrieved chunk 2:
+3.3 Standard Warnings
+
+Patients should be monitored for at least 15 minutes following administration, or 30 minutes for patients with a documented history of any allergic reaction. Localized injection-site reactions (soreness, redness, mild swelling) are common and do not by themselves require secondary review. Systemic reactions such as fever, chills, or fatigue lasting more than 48 hours should be documented and reported.
+
+Section 4: Adverse Event Documentation
+
+4.1 Reporting Thresholds
+
+Retrieved chunk 3:
+4.1 Reporting Thresholds
+
+Any adverse event classified as moderate or severe must be documented within 24 hours of occurrence, including onset time, duration, severity, and any treatment administered. Mild, self-limiting reactions consistent with expected reactogenicity do not require individual reporting but should be captured in aggregate monitoring where available.
+
+4.2 Escalation Criteria
+
+============================================================
+

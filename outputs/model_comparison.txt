@@ -1,0 +1,6 @@
+Logistic Regression F1-score: 0.7010
+Random Forest F1-score: 0.6250
+
+Selected model: logistic_regression
+
+The model with the higher test F1-score was selected. F1-score balances precision and recall, making it useful for comparing the two classification models.
